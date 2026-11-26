@@ -1,0 +1,4 @@
+# dsh-go Codex quota strip
+- insert:
+    - id: local-codex-usage
+      name: local-codex-usage

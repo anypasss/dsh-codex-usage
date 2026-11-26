@@ -1,0 +1,6 @@
+# Local display preference; each installation keeps its own choice.
+preferences.json
+preferences.json.tmp-*
+
+node_modules/
+.DS_Store
